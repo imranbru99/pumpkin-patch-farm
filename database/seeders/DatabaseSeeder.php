@@ -248,5 +248,7 @@ Staff: field and checkout records."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
